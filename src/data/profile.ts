@@ -1,0 +1,58 @@
+export const profile = {
+  name: "Nagarjuna Reddy Dondeti",
+  firstName: "Nagarjuna",
+  title: "Generative AI & Agentic AI Engineer",
+  heroDescription:
+    "Final-year CSE (AI & ML) student who leads generative AI teams. I design multi-agent systems with LangGraph, RAG and MCP where large language models explain — but never calculate — so the output stays deterministic, verifiable and trustworthy.",
+  aboutBio:
+    "I'm a final-year Computer Science student who lives in the space between a raw LLM and a production system. As team leader at Huebits Tech I built a 9-agent LangGraph debate pipeline where the model explains but a deterministic Decimal math engine decides, wrapped with ChromaDB retrieval and 562 passing tests.",
+  email: "nagarjuna.dondeti@sasi.ac.in",
+  phone: "+91-7569646975",
+  location: "Andhra Pradesh, India",
+  github: "https://github.com/",
+  linkedin: "https://www.linkedin.com/",
+  resume: "/resume.pdf",
+  skills: {
+    languages: ["Python", "TypeScript", "Java", "SQL", "Bash"],
+    ai: [
+      "LangGraph",
+      "Multi-Agent Systems",
+      "RAG",
+      "ChromaDB",
+      "MCP",
+      "Guardrails",
+      "Prompt Engineering",
+      "Gemini API",
+    ],
+    mldl: [
+      "Scikit-learn",
+      "XGBoost",
+      "TensorFlow",
+      "Keras",
+      "PyTorch",
+      "OpenCV",
+    ],
+    data: ["NumPy", "Pandas", "Matplotlib", "Seaborn", "Power BI", "Tableau"],
+    tools: [
+      "AWS SageMaker",
+      "Azure",
+      "Git",
+      "GitHub Actions",
+      "FastAPI",
+      "Linux",
+      "Google Colab",
+    ],
+  },
+  certifications: [
+    "Top 5 Performing Team out of 33 — Huebits Tech",
+    "Oracle Agentic AI Foundations",
+    "Generative AI Professional Engineer (Microsoft Azure)",
+    "NPTEL Internet of Things (IoT)",
+  ],
+  interests: [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Generative AI",
+    "Agentic AI",
+  ],
+};
